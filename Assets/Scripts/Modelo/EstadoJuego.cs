@@ -104,7 +104,3 @@ namespace ExplosionesIncrementales.Modelo
 
 
 
-/*   if (Dinero < Impuestos.MontoProximo) return false;
-            Dinero -= Impuestos.MontoProximo;
-            Impuestos.SubirMonto();
-            return true;*/
